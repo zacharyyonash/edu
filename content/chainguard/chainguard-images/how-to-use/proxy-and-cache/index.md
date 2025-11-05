@@ -1,14 +1,14 @@
 ---
-title: "Proxy and cache Helm Charts with Artifactory"
+title: "Proxy and Cache Helm Charts with Artifactory"
 linktitle: "Proxy and Cache Helm Charts"
 aliases:
 type: "article"
-description: "Use Artifactory to proxy and cache Chainguard imaguarded Helm charts"
-lead: "Use Artifactory to proxy and cache Chainguard imaguarded Helm charts"
+description: "Use Artifactory to proxy and cache Chainguard iamguarded Helm Charts"
+lead: "Use Artifactory to proxy and cache Chainguard iamguarded Helm Charts"
 date: 2025-07-14T08:10:31+00:00
 lastmod: 2025-07-14T08:10:31+00:00
 draft: false
-tags: ["Chainguard Containers", "Helm charts", "Artifactory", "iamguarded", "Product"]
+tags: ["Chainguard Containers", "Helm Charts", "Artifactory", "iamguarded", "Product"]
 images: []
 menu:
   docs:
@@ -79,8 +79,7 @@ secret/chainguard-pull-secret created
 
 helm install kafka oci://chainguard.jfrog.io/iamguarded-charts/YOUR-ORGANIZATION/iamguarded-charts/kafka \
     --set image.registry=chainguard.jfrog.io \
-    --set image.repository=iamguarded-charts/YOUR-ORGANIZATION/iamguarded-charts/kafka \
-    --set "global.org=$ORGANIZATION" \
+    --set image.repository=$ORGANIZATION/kafka \
     --set "global.imagePullSecrets[0].name=chainguard-pull-secret"
 
     Pulled: chainguard.jfrog.io/iamguarded-charts/YOUR-ORGANIZATION/iamguarded-charts/kafka:32.2.18
